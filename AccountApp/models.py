@@ -15,6 +15,10 @@ class Doctor(User):
     updated_at = models.DateTimeField(auto_now=True)
     #specialities = models.ManyToManyField("AccountApp.Specialty", related_name='doctors')
     specialties = models.ManyToManyField('Specialty', related_name='doctors')
+    class Meta:
+        verbose_name = "Doctor"
+        verbose_name_plural = "Doctors"
+   
 
 number_validator =RegexValidator(r'^\d{8}$', message="Le numéro doit contenir exactement 8 chiffres.")
 
@@ -27,11 +31,19 @@ class Patient(User):
     birth_date = models.DateField(validators=[validate_birth_date])
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+    class Meta:
+        verbose_name = "Patient"
+        verbose_name_plural = "Patients"
 
 class Specialty(models.Model):
     name = models.CharField(max_length=255)
     description = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
-    #doctors = models.ManyToManyField(Doctor, related_name='specialties') ///optional, since we already have the reverse relationship defined in the Doctor model
+    class Meta:
+        verbose_name = "Specialty"
+        verbose_name_plural = "Specialties"
 
+    #doctors = models.ManyToManyField(Doctor, related_name='specialties') ///optional, since we already have the reverse relationship defined in the Doctor model
+def __str__(self):
+    return self.name
