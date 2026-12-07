@@ -20,7 +20,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
+<<<<<<< HEAD
 SECRET_KEY = 'django-insecure-+kywz3u9!k+deu5m#^qn2+2m5_0x7n*)*g6$dcw)h!43us(0aj'
+=======
+SECRET_KEY = 'django-insecure-2bb^4zz3qgx!msg6fzn+bo=na96x(^c&ise*5qrplyz3ij47tv'
+>>>>>>> upstream/main
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -56,7 +60,11 @@ ROOT_URLCONF = 'workshop3A7.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
+<<<<<<< HEAD
         'DIRS': [],
+=======
+        'DIRS': [BASE_DIR / 'Templates'],
+>>>>>>> upstream/main
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -77,7 +85,11 @@ WSGI_APPLICATION = 'workshop3A7.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
+<<<<<<< HEAD
         'NAME': BASE_DIR / 'WissemAmiri3A7.sqlite3',
+=======
+        'NAME': BASE_DIR / '3A7.sqlite3',
+>>>>>>> upstream/main
     }
 }
 
@@ -122,6 +134,12 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+<<<<<<< HEAD
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 AUTH_USER_MODEL = 'AccountApp.User'
+=======
+MEDIA_URL = "/media/"
+MEDIA_ROOT = BASE_DIR / "media"
+AUTH_USER_MODEL= "AccountApp.User"
+>>>>>>> upstream/main

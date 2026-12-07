@@ -1,6 +1,11 @@
 version = 1
+<<<<<<< HEAD
 revision = 5
 requires-python = ">=3.14"
+=======
+revision = 3
+requires-python = ">=3.12"
+>>>>>>> upstream/main
 
 [[package]]
 name = "asgiref"
@@ -28,7 +33,11 @@ wheels = [
 [[package]]
 name = "myproject-3a7"
 version = "0.1.0"
+<<<<<<< HEAD
 source = { editable = "." }
+=======
+source = { virtual = "." }
+>>>>>>> upstream/main
 dependencies = [
     { name = "django" },
 ]
